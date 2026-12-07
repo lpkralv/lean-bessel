@@ -174,4 +174,4 @@ pull request to Mathlib has been opened for it.
 
 The code is licensed under the Apache License 2.0; see `LICENSE`.
 
-Zenodo DOI: to be added on release.
+Zenodo DOI for v0.1.0: [10.5281/zenodo.24908314](https://doi.org/10.5281/zenodo.24908314). The concept DOI [10.5281/zenodo.24908313](https://doi.org/10.5281/zenodo.24908313) always points to the latest version.
